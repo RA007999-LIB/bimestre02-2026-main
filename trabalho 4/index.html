@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1994—2001 · A Era de Ouro 32 &amp; 64 Bits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navegação Minimalista -->
+  <header class="site-nav py-3">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between">
+        <a href="#" class="brand-mark">
+          <span class="brand-dot"></span>
+          <span>1994—2001</span>
+        </a>
+
+        <nav class="d-none d-md-flex align-items-center gap-4">
+          <a href="#ocarina" class="nav-link-clean">Ocarina of Time</a>
+          <a href="#consoles" class="nav-link-clean">Consoles</a>
+          <a href="#consoles" data-open-accordion="collapseN64" class="nav-link-clean">Nintendo 64</a>
+          <a href="#consoles" data-open-accordion="collapseGC" class="nav-link-clean">GameCube</a>
+          <a href="#consoles" data-open-accordion="collapseSaturn" class="nav-link-clean">Sega Saturn</a>
+        </nav>
+
+        <a href="#consoles" class="btn-pill-cobalt btn-pill-sm">Explorar Acervo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Editorial -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="mb-3">
+            <span class="eyebrow-pill">Geração 32 &amp; 64 Bits</span>
+          </div>
+          <h1 class="hero-headline font-editorial mb-4">
+            Onde os mundos 3D <span>ganharam alma.</span>
+          </h1>
+          <p class="hero-lead mb-4">
+            Entre 1994 e 2001, três arquiteturas lendárias redefiniram o design de jogos: a precisão arcade do Sega Saturn, a revolução analógica do Nintendo 64 e a potência compacta do GameCube.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#consoles" class="btn-pill-cobalt">Ver Consoles e Jogos</a>
+            <a href="#ocarina" class="btn-pill-outline">Ocarina of Time</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="showcase-frame">
+            <img src="imagens/hero-consoles.png" alt="Ilustração minimalista dos consoles Sega Saturn, Nintendo 64 e GameCube" class="w-100">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Faixa de Marcos Históricos -->
+  <section class="metrics-strip py-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <div class="metric-value font-editorial">1994</div>
+          <div class="metric-label">Estreia do Sega Saturn no Japão</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="metric-value font-editorial">64-Bit</div>
+          <div class="metric-label">Alavanca analógica e 4 portas nativas</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="metric-value font-editorial">1998</div>
+          <div class="metric-label">Lançamento de Ocarina of Time</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="metric-value font-editorial">MiniDVD</div>
+          <div class="metric-label">Mídia óptica proprietária do GameCube</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Destaque: Ocarina of Time -->
+  <section id="ocarina" class="spotlight-section">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5">
+          <div class="showcase-frame">
+            <img src="imagens/zelda-ocarina.png" alt="Triforce e Ocarina em acabamento platina e azul cobalto" class="w-100">
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="mb-3">
+            <span class="eyebrow-pill eyebrow-platinum">Obra-Prima de 1998</span>
+          </div>
+          <h2 class="section-title font-editorial mb-3">
+            The Legend of Zelda: Ocarina of Time
+          </h2>
+          <p class="hero-lead mb-4">
+            Mais do que transportar Hyrule para três dimensões, Ocarina of Time criou a gramática moderna dos jogos de aventura: trava de mira em combate, transição dinâmica entre dia e noite, viagem temporal e melodias que alteram o próprio mundo.
+          </p>
+
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="spec-mini-card h-100">
+                <div class="spec-mini-title">Inovação</div>
+                <div class="spec-mini-val">Z-Targeting 3D</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="spec-mini-card h-100">
+                <div class="spec-mini-title">Plataforma</div>
+                <div class="spec-mini-val">N64 &amp; GameCube</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="spec-mini-card h-100">
+                <div class="spec-mini-title">Composição</div>
+                <div class="spec-mini-val">Koji Kondo</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Principal com Bootstrap Accordion -->
+  <section id="consoles" class="accordion-section">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5">
+        <div>
+          <span class="eyebrow-pill mb-2">Catálogo Interativo</span>
+          <h2 class="section-title font-editorial mb-0">Consoles &amp; Clássicos Eternos</h2>
+        </div>
+        <div class="d-flex gap-2">
+          <button id="btnExpandAll" type="button" class="btn-pill-outline btn-pill-sm">Expandir todos</button>
+          <button id="btnCollapseAll" type="button" class="btn-pill-outline btn-pill-sm">Recolher</button>
+        </div>
+      </div>
+
+      <div class="accordion editorial-accordion" id="consolesAccordion">
+
+        <!-- 01. NINTENDO 64 -->
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingN64">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseN64" aria-expanded="true" aria-controls="collapseN64">
+              <span class="acc-left">
+                <span class="acc-year">1996</span>
+                <span class="acc-console-name font-editorial">Nintendo 64</span>
+                <span class="acc-tag">64-Bit · Cartucho</span>
+              </span>
+              <span class="acc-toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div id="collapseN64" class="accordion-collapse collapse show" aria-labelledby="headingN64" data-bs-parent="#consolesAccordion">
+            <div class="accordion-body">
+              <div class="console-panel-card">
+                <div class="row g-4 align-items-center mb-4">
+                  <div class="col-md-5">
+                    <div class="console-render-wrap">
+                      <img src="imagens/nintendo64.png" alt="Console Nintendo 64" class="w-100">
+                    </div>
+                  </div>
+                  <div class="col-md-7">
+                    <h4 class="font-editorial h3 mb-3">A revolução do controle analógico</h4>
+                    <p style="color: var(--text-secondary);" class="mb-3">
+                      Projetado sob o codinome <em>Project Reality</em>, o Nintendo 64 abandonou os tempos de carregamento dos CDs em favor de cartuchos de alta velocidade, estreando o direcional analógico que definiu a movimentação em ambientes tridimensionais e transformando a sala de estar com quatro portas nativas para multiplayer.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2">
+                      <span class="hw-pill">CPU MIPS R4300i · 93.75 MHz</span>
+                      <span class="hw-pill">4 Entradas de Controle</span>
+                      <span class="hw-pill">Expansion Pak 8 MB</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Ação &amp; Aventura</span>
+                        <span class="game-year-badge">1998</span>
+                      </div>
+                      <h5 class="classic-game-title">The Legend of Zelda: Ocarina of Time</h5>
+                      <p class="classic-game-desc">Jornada épica por Hyrule entre duas linhas temporais, com masmorras icônicas e combate tático em terceira pessoa.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Plataforma 3D</span>
+                        <span class="game-year-badge">1996</span>
+                      </div>
+                      <h5 class="classic-game-title">Super Mario 64</h5>
+                      <p class="classic-game-desc">Definiu as regras de física, câmera livre e exploração não-linear dentro dos quadros do Castelo da Princesa Peach.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">FPS &amp; Espionagem</span>
+                        <span class="game-year-badge">1997</span>
+                      </div>
+                      <h5 class="classic-game-title">GoldenEye 007</h5>
+                      <p class="classic-game-desc">Provou que jogos de tiro em primeira pessoa funcionavam nos consoles e imortalizou as disputas em tela dividida.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Corrida Arcade</span>
+                        <span class="game-year-badge">1996</span>
+                      </div>
+                      <h5 class="classic-game-title">Mario Kart 64</h5>
+                      <p class="classic-game-desc">Pistas memoráveis em 3D e o lendário modo Battle para quatro jogadores simultâneos.</p>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02. NINTENDO GAMECUBE -->
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingGC">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseGC" aria-expanded="false" aria-controls="collapseGC">
+              <span class="acc-left">
+                <span class="acc-year">2001</span>
+                <span class="acc-console-name font-editorial">Nintendo GameCube</span>
+                <span class="acc-tag">128-Bit · MiniDVD</span>
+              </span>
+              <span class="acc-toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div id="collapseGC" class="accordion-collapse collapse" aria-labelledby="headingGC" data-bs-parent="#consolesAccordion">
+            <div class="accordion-body">
+              <div class="console-panel-card">
+                <div class="row g-4 align-items-center mb-4">
+                  <div class="col-md-5">
+                    <div class="console-render-wrap">
+                      <img src="imagens/gamecube.png" alt="Console Nintendo GameCube edição platina" class="w-100">
+                    </div>
+                  </div>
+                  <div class="col-md-7">
+                    <h4 class="font-editorial h3 mb-3">Design icônico e potência pura</h4>
+                    <p style="color: var(--text-secondary);" class="mb-3">
+                      Com sua silhueta cúbica metálica e alça integrada, o GameCube combinou engenharia térmica eficiente, leitura rápida em discos MiniDVD de 8 cm e um dos controles mais ergonômicos da história — além do pioneiro controle sem fio WaveBird.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2">
+                      <span class="hw-pill">IBM PowerPC Gekko · 486 MHz</span>
+                      <span class="hw-pill">GPU ATI Flipper</span>
+                      <span class="hw-pill">Discos MiniDVD 1.5 GB</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Luta &amp; Crossover</span>
+                        <span class="game-year-badge">2001</span>
+                      </div>
+                      <h5 class="classic-game-title">Super Smash Bros. Melee</h5>
+                      <p class="classic-game-desc">O título mais vendido do console, celebrado até hoje por sua precisão técnica e velocidade competitiva.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Aventura Sci-Fi</span>
+                        <span class="game-year-badge">2002</span>
+                      </div>
+                      <h5 class="classic-game-title">Metroid Prime</h5>
+                      <p class="classic-game-desc">Reimaginou Samus Aran em primeira pessoa mantendo intacta a atmosfera de isolamento e exploração.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Ação &amp; Aventura</span>
+                        <span class="game-year-badge">2002</span>
+                      </div>
+                      <h5 class="classic-game-title">The Legend of Zelda: The Wind Waker</h5>
+                      <p class="classic-game-desc">Direção de arte cel-shaded atemporal e exploração marítima livre pelo Grande Oceano.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Survival Horror</span>
+                        <span class="game-year-badge">2005</span>
+                      </div>
+                      <h5 class="classic-game-title">Resident Evil 4</h5>
+                      <p class="classic-game-desc">Estreou exclusivamente no GameCube e redefiniu os jogos de ação com a câmera sobre o ombro.</p>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03. SEGA SATURN -->
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingSaturn">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSaturn" aria-expanded="false" aria-controls="collapseSaturn">
+              <span class="acc-left">
+                <span class="acc-year">1994</span>
+                <span class="acc-console-name font-editorial">Sega Saturn</span>
+                <span class="acc-tag">32-Bit · CD-ROM</span>
+              </span>
+              <span class="acc-toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div id="collapseSaturn" class="accordion-collapse collapse" aria-labelledby="headingSaturn" data-bs-parent="#consolesAccordion">
+            <div class="accordion-body">
+              <div class="console-panel-card">
+                <div class="row g-4 align-items-center mb-4">
+                  <div class="col-md-5">
+                    <div class="console-render-wrap">
+                      <img src="imagens/segasaturn.png" alt="Console Sega Saturn" class="w-100">
+                    </div>
+                  </div>
+                  <div class="col-md-7">
+                    <h4 class="font-editorial h3 mb-3">A supremacia dos fliperamas em casa</h4>
+                    <p style="color: var(--text-secondary);" class="mb-3">
+                      Equipado com dois processadores Hitachi SH-2 e um dos melhores controles de 6 botões já produzidos, o Sega Saturn tornou-se um fenômeno no Japão e o santuário definitivo para jogos de luta 2D, shoot 'em ups e clássicos experimentais do Sonic Team.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2">
+                      <span class="hw-pill">Dual Hitachi SH-2 · 28.6 MHz</span>
+                      <span class="hw-pill">Controle 6 Botões / 3D Pad</span>
+                      <span class="hw-pill">Cartucho de Expansão RAM</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Ação Onírica</span>
+                        <span class="game-year-badge">1996</span>
+                      </div>
+                      <h5 class="classic-game-title">NiGHTS into Dreams...</h5>
+                      <p class="classic-game-desc">Voo acrobático pelo mundo dos sonhos criado por Yuji Naka e Naoto Ohshima para estrear o controle 3D Pad.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">RPG Estratégico</span>
+                        <span class="game-year-badge">1998</span>
+                      </div>
+                      <h5 class="classic-game-title">Panzer Dragoon Saga</h5>
+                      <p class="classic-game-desc">Obra cult rara com combates aéreos táticos em 360 graus sobre dragões e atmosfera melancólica.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Luta 3D</span>
+                        <span class="game-year-badge">1995</span>
+                      </div>
+                      <h5 class="classic-game-title">Virtua Fighter 2</h5>
+                      <p class="classic-game-desc">O título mais vendido do Saturn no Japão, impressionando ao rodar em alta resolução a 60 fps.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Corrida Arcade</span>
+                        <span class="game-year-badge">1995</span>
+                      </div>
+                      <h5 class="classic-game-title">Sega Rally Championship</h5>
+                      <p class="classic-game-desc">Conversão impecável dos arcades com aderência dinâmica entre asfalto, terra e lama.</p>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04. HALL DA FAMA DA ÉPOCA -->
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingHall">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHall" aria-expanded="false" aria-controls="collapseHall">
+              <span class="acc-left">
+                <span class="acc-year">94—01</span>
+                <span class="acc-console-name font-editorial">Joias Raras &amp; Clássicos Cult</span>
+                <span class="acc-tag">Seleção Curada</span>
+              </span>
+              <span class="acc-toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div id="collapseHall" class="accordion-collapse collapse" aria-labelledby="headingHall" data-bs-parent="#consolesAccordion">
+            <div class="accordion-body">
+              <div class="console-panel-card">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Nintendo 64</span>
+                        <span class="game-year-badge">2000</span>
+                      </div>
+                      <h5 class="classic-game-title">The Legend of Zelda: Majora's Mask</h5>
+                      <p class="classic-game-desc">Sequência sombria de Ocarina of Time estruturada em um ciclo tenso de três dias antes da queda da Lua.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Nintendo 64</span>
+                        <span class="game-year-badge">1998</span>
+                      </div>
+                      <h5 class="classic-game-title">Banjo-Kazooie</h5>
+                      <p class="classic-game-desc">O auge da Rareware nos jogos de aventura e coleta, com humor britânico e trilha sonora dinâmica.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Sega Saturn</span>
+                        <span class="game-year-badge">1997</span>
+                      </div>
+                      <h5 class="classic-game-title">Radiant Silvergun</h5>
+                      <p class="classic-game-desc">Clássico absoluto da Treasure que elevou os jogos de nave arcade a uma experiência estratégica profunda.</p>
+                    </article>
+                  </div>
+                  <div class="col-md-6">
+                    <article class="classic-game-card">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="game-genre-label">Nintendo GameCube</span>
+                        <span class="game-year-badge">2002</span>
+                      </div>
+                      <h5 class="classic-game-title">Super Mario Sunshine</h5>
+                      <p class="classic-game-desc">Aventura ensolarada na Ilha Delfino combinando acrobacias clássicas com o propulsor aquático F.L.U.D.D.</p>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé Editorial -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <div class="brand-mark mb-3">
+            <span class="brand-dot"></span>
+            <span>1994—2001</span>
+          </div>
+          <p style="color: var(--text-secondary); max-width: 340px;" class="small">
+            Uma celebração da arquitetura, da engenharia e dos mundos inesquecíveis que definiram a transição para os videogames modernos.
+          </p>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="footer-heading">Consoles</div>
+          <ul class="list-unstyled">
+            <li><a href="#consoles" data-open-accordion="collapseN64" class="footer-link">Nintendo 64 (1996)</a></li>
+            <li><a href="#consoles" data-open-accordion="collapseGC" class="footer-link">Nintendo GameCube (2001)</a></li>
+            <li><a href="#consoles" data-open-accordion="collapseSaturn" class="footer-link">Sega Saturn (1994)</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <div class="footer-heading">Destaques</div>
+          <ul class="list-unstyled">
+            <li><a href="#ocarina" class="footer-link">Zelda: Ocarina of Time</a></li>
+            <li><a href="#consoles" data-open-accordion="collapseN64" class="footer-link">Super Mario 64 &amp; GoldenEye</a></li>
+            <li><a href="#consoles" data-open-accordion="collapseGC" class="footer-link">Metroid Prime &amp; Smash Melee</a></li>
+            <li><a href="#consoles" data-open-accordion="collapseHall" class="footer-link">Joias Raras 1994—2001</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <span>© 1994—2001 · Acervo Clássicos 32 &amp; 64 Bits</span>
+        <span>Nintendo 64 · GameCube · Sega Saturn</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

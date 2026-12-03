@@ -1,0 +1,443 @@
+/* ==========================================================================
+   Design Editorial Minimalista — Paleta: Platina & Azul Cobalto
+   Base: Azul-Marinho Profundo (#0B1120)
+   Superfícies & Bordas: Prata Ardósia (#334155 / #CBD5E1)
+   Destaque: Azul Sega / Cobalto (#38BDF8 / #0284C7)
+   ========================================================================== */
+
+:root {
+  --bg-navy: #0B1120;
+  --surface-1: #11192C;
+  --surface-2: #19243B;
+  --surface-hover: #212F4C;
+  --slate-line: #334155;
+  --platinum-main: #CBD5E1;
+  --platinum-bright: #E2E8F0;
+  --cobalt-deep: #0369A1;
+  --cobalt-main: #0284C7;
+  --sega-blue: #38BDF8;
+  --sega-tint: rgba(56, 189, 248, 0.12);
+  --platinum-tint: rgba(203, 213, 225, 0.10);
+  --border-hairline: rgba(148, 163, 184, 0.22);
+  --text-main: #F8FAFC;
+  --text-secondary: #94A3B8;
+}
+
+body {
+  background-color: var(--bg-navy);
+  color: var(--text-main);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Tipografia Editorial de Alto Contraste */
+.font-editorial {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  letter-spacing: -0.025em;
+}
+
+/* Navegação Superior Limpa */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(11, 17, 32, 0.86);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.brand-mark {
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: -0.03em;
+  color: var(--text-main);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--sega-blue), var(--platinum-main));
+  display: inline-block;
+}
+
+.nav-link-clean {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-link-clean:hover {
+  color: var(--text-main);
+}
+
+/* Botões Pill Minimalistas */
+.btn-pill-cobalt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.72rem 1.5rem;
+  border-radius: 999px;
+  background-color: var(--sega-blue);
+  color: #061324;
+  font-weight: 600;
+  font-size: 0.92rem;
+  border: 1px solid #7DD3FC;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-pill-cobalt:hover {
+  background-color: #7DD3FC;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(56, 189, 248, 0.25);
+}
+
+.btn-pill-sm {
+  padding: 0.48rem 1.15rem;
+  font-size: 0.85rem;
+}
+
+.btn-pill-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.72rem 1.5rem;
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--platinum-bright);
+  font-weight: 500;
+  font-size: 0.92rem;
+  border: 1px solid rgba(203, 213, 225, 0.35);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-pill-outline:hover {
+  border-color: var(--platinum-bright);
+  background-color: var(--platinum-tint);
+}
+
+/* Eyebrow Tags */
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background-color: var(--sega-tint);
+  color: var(--sega-blue);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.eyebrow-platinum {
+  background-color: var(--platinum-tint);
+  color: var(--platinum-main);
+  border-color: rgba(203, 213, 225, 0.28);
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 5.5rem 0 4.5rem;
+  position: relative;
+}
+
+.hero-headline {
+  font-size: clamp(2.65rem, 5.2vw, 4.4rem);
+  line-height: 1.04;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.hero-headline span {
+  color: var(--sega-blue);
+}
+
+.hero-lead {
+  font-size: 1.12rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  max-width: 520px;
+}
+
+.showcase-frame {
+  background-color: var(--surface-1);
+  border: 1px solid var(--border-hairline);
+  border-radius: 24px;
+  padding: 1rem;
+  box-shadow: 0 30px 70px rgba(3, 7, 18, 0.72), 0 0 60px rgba(56, 189, 248, 0.08);
+}
+
+.showcase-frame img {
+  border-radius: 16px;
+}
+
+/* Faixa de Marcos Históricos */
+.metrics-strip {
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  background-color: var(--surface-1);
+}
+
+.metric-value {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--platinum-bright);
+  letter-spacing: -0.03em;
+}
+
+.metric-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* Seção Editorial Spotlight (Ocarina of Time) */
+.spotlight-section {
+  padding: 5.5rem 0;
+}
+
+.section-title {
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.spec-mini-card {
+  background-color: var(--surface-1);
+  border: 1px solid var(--border-hairline);
+  border-radius: 16px;
+  padding: 1.15rem;
+}
+
+.spec-mini-title {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--platinum-main);
+  margin-bottom: 0.25rem;
+}
+
+.spec-mini-val {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--sega-blue);
+}
+
+/* ==========================================================================
+   Bootstrap Accordion Estilizado — Platina & Azul Cobalto
+   ========================================================================== */
+.accordion-section {
+  padding: 4.5rem 0 6rem;
+}
+
+.editorial-accordion .accordion-item {
+  background-color: transparent;
+  border-color: var(--border-hairline);
+  transition: background-color 0.25s ease;
+}
+
+.editorial-accordion .accordion-button {
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.editorial-accordion .accordion-button:hover .acc-console-name {
+  color: var(--sega-blue);
+}
+
+.acc-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.acc-year {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--sega-blue);
+  min-width: 48px;
+}
+
+.acc-console-name {
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.acc-tag {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--platinum-main);
+  background-color: var(--platinum-tint);
+  border: 1px solid rgba(203, 213, 225, 0.26);
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+}
+
+/* Ícone circular minimalista + / - no botão do Accordion */
+.acc-toggle-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(203, 213, 225, 0.32);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.3s ease;
+}
+
+.acc-toggle-icon::before,
+.acc-toggle-icon::after {
+  content: "";
+  position: absolute;
+  background-color: var(--platinum-bright);
+  border-radius: 2px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.acc-toggle-icon::before {
+  width: 14px;
+  height: 2px;
+}
+
+.acc-toggle-icon::after {
+  width: 2px;
+  height: 14px;
+}
+
+.accordion-button:not(.collapsed) .acc-toggle-icon {
+  background-color: var(--sega-blue);
+  border-color: #7DD3FC;
+}
+
+.accordion-button:not(.collapsed) .acc-toggle-icon::before {
+  background-color: #061324;
+}
+
+.accordion-button:not(.collapsed) .acc-toggle-icon::after {
+  transform: rotate(90deg);
+  opacity: 0;
+}
+
+/* Conteúdo interno do Accordion */
+.console-panel-card {
+  background-color: var(--surface-1);
+  border: 1px solid var(--border-hairline);
+  border-radius: 20px;
+  padding: 1.75rem;
+}
+
+.console-render-wrap {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.26);
+  background-color: var(--bg-navy);
+}
+
+.hw-pill {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--platinum-main);
+  background-color: var(--surface-2);
+  border: 1px solid var(--border-hairline);
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+}
+
+/* Cards de Jogos dentro do Accordion */
+.classic-game-card {
+  background-color: var(--surface-2);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 16px;
+  padding: 1.35rem;
+  height: 100%;
+  transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.classic-game-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--sega-blue);
+  background-color: var(--surface-hover);
+}
+
+.game-year-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--sega-blue);
+  background-color: var(--sega-tint);
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+}
+
+.game-genre-label {
+  font-size: 0.78rem;
+  color: var(--platinum-main);
+  font-weight: 500;
+}
+
+.classic-game-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin: 0.5rem 0 0.45rem;
+}
+
+.classic-game-desc {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin-bottom: 0;
+}
+
+/* Rodapé Editorial */
+.site-footer {
+  border-top: 1px solid var(--border-hairline);
+  background-color: var(--surface-1);
+  padding: 4rem 0 2.5rem;
+}
+
+.footer-heading {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--platinum-bright);
+  margin-bottom: 1rem;
+}
+
+.footer-link {
+  display: inline-block;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 0.55rem;
+  transition: color 0.2s ease;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  color: var(--sega-blue);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+}
